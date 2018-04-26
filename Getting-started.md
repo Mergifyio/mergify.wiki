@@ -43,19 +43,17 @@ All Github branch protection features are available. You can read more detail on
 Now when a contributor will send a Pull Request to this repository, Mergify will post a status check about the state
 of this Pull Request.
 
-[ADD SCREENSHOT OF THE STATUS CHECK]
+[[https://raw.githubusercontent.com/wiki/Mergifyio/mergify-engine/mergify-status-ko.png|alt=status check]]
 
 When all criteria of the policies are OK, Mergify will merge the base branch into the PR, wait one last time for the required CI status. And if the Pull Request still pass the CI. Mergify.io will automatically merge your Pull Request.
 
-[ADD THE MERGIFY MERGE COMMIT SCREENSHOT]
+[[https://raw.githubusercontent.com/wiki/Mergifyio/mergify-engine/mergify-merge.png|alt=merge]]
 
 Mergify.io merge a Pull Request automatically only when this one is up to date and pass your policy criteria.
 
 You can follow the state of the mergify merge queue at https://mergify.io/dashboard
 
 Now, that Mergify.io is setuped, you can go back on what matter for your project and let us babysit your Pull Requests.
-
-[ADD SCREENSHOT OF THE DASHBOARD QUEUE]
 
 ## Default policy configuration
 ```
