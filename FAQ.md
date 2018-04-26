@@ -1,3 +1,3 @@
-##  Where the mergify policy file is located ?
+##  Where is the mergify policy file located?
 
-In root of the repository in `.mergify.yaml`
+In the root directory of the repository with the name `.mergify.yaml`.
