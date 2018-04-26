@@ -1,5 +1,3 @@
-# Getting started
-
 ## Installation
 
 First login with your Githup account on https://mergify.io/
