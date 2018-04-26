@@ -11,10 +11,14 @@ Next, go to https://github.com/apps/mergify/installations/new, and enroll reposi
 On root of each repository, create a .mergify.yml file with the minimal content to apply the defaults policies:
 
 ```
-policies:
+cd <myrepo>
+echo "policies:" > .mergify.yml
+git add .mergify.yml
+git commit -m "Enable mergify.io"
+git push
 ```
 
-A more realitic example will look like:
+A more realistic example of the .mergify.yml file would look like :
 
 ```
 policies:
@@ -34,6 +38,25 @@ policies:
 You can define a per branch policy in "branches", to match multiple branch at once you can use a regex.
 
 All Github branch protection features are available. You can read more detail on each attributes on: https://developer.github.com/v3/repos/branches/#update-branch-protection
+
+## Mergify.io is now ready, what will happen next ?
+
+Now when a contributor will send a Pull Request to this repository, Mergify will post a status check about the state
+of this Pull Request.
+
+[ADD SCREENSHOT OF THE STATUS CHECK]
+
+When all criteria of the policies are OK, Mergify will merge the base branch into the PR, wait one last time for the required CI status. And if the Pull Request still pass the CI. Mergify.io will automatically merge your Pull Request.
+
+[ADD THE MERGIFY MERGE COMMIT SCREENSHOT]
+
+Mergify.io merge a Pull Request automatically only when this one is up to date and pass your policy criteria.
+
+You can follow the state of the mergify merge queue at https://mergify.io/dashboard
+
+Now, that Mergify.io is setuped, you can go back on what matter for your project and let us babysit your Pull Requests.
+
+[ADD SCREENSHOT OF THE DASHBOARD QUEUE]
 
 ## Default policy configuration
 ```
