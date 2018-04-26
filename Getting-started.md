@@ -32,8 +32,9 @@ policies:
         required_approving_review_count: 1
 ```
 
-"default" is the Github branch protection to use on all branches.
-You can define a per branch policy in "branches", to match multiple branch at once you can use a regex.
+`default` is the Github branch protection to use on all branches.
+
+You can define a per branch policy in `branches`, to match multiple branch at once you can use a regex.
 
 All Github branch protection features are available. You can read more detail on each attributes on: https://developer.github.com/v3/repos/branches/#update-branch-protection
 
